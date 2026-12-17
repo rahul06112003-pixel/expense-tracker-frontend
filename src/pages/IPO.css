@@ -1,99 +1,324 @@
-
 .ipo-page {
-  padding: 28px;
-  color: #1f2937;
+  min-height: 100%;
+  padding: 30px;
+  color: #e5e7eb;
+  background: #0b1120;
 }
 
 .ipo-header {
-  margin-bottom: 32px;
+  margin-bottom: 26px;
+}
+
+.ipo-eyebrow {
+  color: #818cf8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
 }
 
 .ipo-header h1 {
-  margin: 0;
+  margin: 8px 0 0;
+  color: #f8fafc;
   font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
 }
 
-.ipo-header p {
-  margin-top: 8px;
-  color: #6b7280;
+.ipo-header p,
+.ipo-market-heading p {
+  margin: 8px 0 0;
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
-.ipo-section {
-  margin-bottom: 36px;
+/* Summary cards */
+
+.ipo-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
 }
 
-.ipo-section-heading {
+.ipo-summary-card {
+  min-width: 0;
+  padding: 19px;
+  background: #131c2d;
+  border: 1px solid #263349;
+  border-radius: 14px;
+}
+
+.ipo-summary-card span,
+.ipo-summary-card small {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.ipo-summary-card strong {
+  display: block;
+  margin: 12px 0 5px;
+  color: #f8fafc;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.ipo-summary-card small {
+  font-size: 11px;
+}
+
+/* Market section */
+
+.ipo-market {
+  min-width: 0;
+}
+
+.ipo-market-heading h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 21px;
+}
+
+.ipo-market-heading {
+  margin-bottom: 20px;
+}
+
+/* Category tabs */
+
+.ipo-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #263349;
+}
+
+.ipo-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-shrink: 0;
+  padding: 12px 15px;
+  color: #94a3b8;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.ipo-tab:hover {
+  color: #e2e8f0;
+}
+
+.ipo-tab.active {
+  color: #a5b4fc;
+  border-bottom-color: #818cf8;
+}
+
+.ipo-tab span {
+  padding: 3px 7px;
+  color: #a5b4fc;
+  background: #25264b;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+/* Search and filters */
+
+.ipo-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.ipo-search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 14px;
+  background: #131c2d;
+  border: 1px solid #29364b;
+  border-radius: 10px;
+}
+
+.ipo-search>span {
+  color: #94a3b8;
+  font-size: 23px;
+}
+
+.ipo-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 0;
+  color: #f1f5f9;
+  background: transparent;
+  border: 0;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+}
+
+.ipo-search input::placeholder {
+  color: #718096;
+}
+
+.ipo-search:focus-within {
+  border-color: #818cf8;
+}
+
+.ipo-toolbar select {
+  min-width: 140px;
+  padding: 12px;
+  color: #e2e8f0;
+  background: #131c2d;
+  border: 1px solid #29364b;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.ipo-toolbar select:focus {
+  border-color: #818cf8;
+}
+
+/* Results */
+
+.ipo-results-heading {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 18px;
+  margin: 26px 0 16px;
 }
 
-.ipo-section-heading h2 {
+.ipo-results-heading h3 {
   margin: 0;
-  font-size: 22px;
+  color: #f1f5f9;
+  font-size: 16px;
 }
 
-.ipo-section-heading span {
-  color: #6b7280;
-  font-size: 14px;
+.ipo-results-heading>span {
+  color: #94a3b8;
+  font-size: 12px;
 }
+
+/* IPO grid and cards */
 
 .ipo-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
   gap: 18px;
 }
 
 .ipo-card {
+  min-width: 0;
   padding: 20px;
-  background: #ffffff;
-  border: 1px solid #e5e7eb;
+  background: #131c2d;
+  border: 1px solid #273449;
   border-radius: 14px;
-  box-shadow: 0 3px 12px rgb(0 0 0 / 4%);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.ipo-card:hover {
+  transform: translateY(-3px);
+  border-color: #4b5b78;
 }
 
 .ipo-card-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
 .ipo-board,
 .ipo-status {
-  padding: 6px 10px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 650;
 }
 
 .ipo-board {
-  background: #f3f4f6;
-  color: #374151;
+  color: #c4b5fd;
+  background: #25264b;
 }
 
 .status-open {
-  background: #dcfce7;
-  color: #166534;
+  color: #86efac;
+  background: #123b30;
 }
 
 .status-upcoming {
-  background: #dbeafe;
-  color: #1d4ed8;
+  color: #93c5fd;
+  background: #172e50;
+}
+
+.status-closed {
+  color: #fcd34d;
+  background: #3b3017;
+}
+
+.status-listed {
+  color: #c4b5fd;
+  background: #30234b;
 }
 
 .ipo-card h3 {
-  margin: 18px 0;
-  font-size: 17px;
+  margin: 17px 0 4px;
+  color: #f8fafc;
+  font-size: 16px;
   line-height: 1.5;
+  overflow-wrap: anywhere;
 }
+
+.ipo-symbol {
+  margin: 0 0 17px;
+  color: #8493aa;
+  font-size: 11px;
+}
+
+/* Price band */
+
+.ipo-price {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 17px 0;
+  padding: 13px;
+  background: #0d1626;
+  border: 1px solid #202d42;
+  border-radius: 9px;
+}
+
+.ipo-price span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.ipo-price strong {
+  color: #a5b4fc;
+  font-size: 17px;
+}
+
+/* Details */
 
 .ipo-details {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px 12px;
 }
 
 .ipo-details div {
@@ -104,33 +329,928 @@
 }
 
 .ipo-details span {
-  color: #6b7280;
-  font-size: 12px;
+  color: #8493aa;
+  font-size: 11px;
 }
 
 .ipo-details strong {
-  font-size: 14px;
+  color: #e2e8f0;
+  font-size: 12px;
+  font-weight: 600;
   overflow-wrap: anywhere;
 }
 
-.ipo-empty,
-.ipo-error {
-  padding: 20px;
-  background: #f9fafb;
+.ipo-document-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  padding-top: 14px;
+  color: #a5b4fc;
+  border-top: 1px solid #273449;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ipo-document-link:hover {
+  color: #c7d2fe;
+}
+
+.ipo-provider-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #a5b4fc;
+  background: #1b2440;
+  border: 1px solid #2e3b5e;
+}
+
+.ipo-back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #a5b4fc;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ipo-back-link:hover {
+  color: #c7d2fe;
+}
+
+.ipo-details-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ipo-details-stack .ipo-card:hover {
+  transform: none;
+}
+
+.ipo-details-stack .ipo-card h2 {
+  margin: 0 0 18px;
+  color: #f8fafc;
+  font-size: 18px;
+}
+
+.ipo-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.ipo-inline-link {
+  color: #a5b4fc;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.ipo-inline-link:hover {
+  color: #c7d2fe;
+  text-decoration: underline;
+}
+
+/* IPO Centre sub-navigation */
+
+.ipo-subnav {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 5px;
+  background: #131c2d;
+  border: 1px solid #263349;
+  border-radius: 12px;
+}
+
+.ipo-subnav-btn {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #94a3b8;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.ipo-subnav-btn:hover {
+  color: #e2e8f0;
+}
+
+.ipo-subnav-btn.active {
+  background: #818cf8;
+  color: #0b1120;
+}
+
+/* Investor Profiles Manager */
+
+.ip-section {
+  min-width: 0;
+}
+
+.ip-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.ip-header h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 22px;
+}
+
+.ip-header p {
+  margin: 6px 0 0;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 640px;
+}
+
+.ip-security-banner {
+  margin-bottom: 20px;
+  padding: 14px 16px;
+  background: #131c2d;
+  border: 1px solid #2e3b5e;
+  border-left: 3px solid #818cf8;
   border-radius: 10px;
-  color: #6b7280;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ip-security-banner strong {
+  color: #a5b4fc;
+}
+
+.ip-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.ip-alert-success {
+  color: #86efac;
+  background: #103227;
+  border: 1px solid #1e5c45;
+}
+
+.ip-alert-error {
+  color: #fca5a5;
+  background: #29151d;
+  border: 1px solid #7f1d1d;
+}
+
+.ip-alert-dismiss {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ip-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 20px;
+  background: #131c2d;
+  border: 1px solid #273449;
+  border-radius: 14px;
+}
+
+.ip-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ip-consent-badge {
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #86efac;
+  background: #123b30;
+}
+
+.ip-card h3 {
+  margin: 16px 0 0;
+  color: #f8fafc;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+
+.ip-pan-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 16px 0;
+  padding: 13px;
+  background: #0d1626;
+  border: 1px solid #202d42;
+  border-radius: 9px;
+}
+
+.ip-pan-box span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.ip-pan-box strong {
+  color: #a5b4fc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+}
+
+.ip-meta-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #8493aa;
+  font-size: 11px;
+  margin-bottom: 16px;
+}
+
+.ip-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #263349;
+}
+
+.ip-primary-btn,
+.ip-secondary-btn,
+.ip-danger-btn,
+.ip-danger-solid-btn {
+  padding: 10px 16px;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.ip-primary-btn {
+  border: 0;
+  background: #818cf8;
+  color: #0b1120;
+}
+
+.ip-primary-btn:hover:not(:disabled) {
+  background: #a5b4fc;
+}
+
+.ip-secondary-btn {
+  flex: 1;
+  border: 1px solid #334155;
+  background: #0d1626;
+  color: #e2e8f0;
+}
+
+.ip-secondary-btn:hover:not(:disabled) {
+  border-color: #818cf8;
+}
+
+.ip-danger-btn {
+  flex: 1;
+  border: 1px solid #7f1d1d;
+  background: #29151d;
+  color: #fca5a5;
+}
+
+.ip-danger-btn:hover:not(:disabled) {
+  background: #3b1c27;
+}
+
+.ip-danger-solid-btn {
+  border: 0;
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.ip-danger-solid-btn:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.ip-primary-btn:disabled,
+.ip-secondary-btn:disabled,
+.ip-danger-btn:disabled,
+.ip-danger-solid-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Modal */
+
+.ip-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(5, 8, 18, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.ip-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 24px;
+  background: #131c2d;
+  border: 1px solid #2b3a55;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.ip-modal-sm {
+  max-width: 420px;
+}
+
+.ip-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ip-modal-header h2 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 19px;
+}
+
+.ip-modal-header p {
+  margin: 5px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.ip-close-btn {
+  border: 0;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ip-close-btn:hover {
+  color: #f8fafc;
+}
+
+.ip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ip-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ip-field label {
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ip-field input,
+.ip-field select {
+  width: 100%;
+  padding: 11px 12px;
+  color: #f8fafc;
+  background: #0b1120;
+  border: 1px solid #2e3b54;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.ip-field input:focus,
+.ip-field select:focus {
+  border-color: #818cf8;
+}
+
+.ip-toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e2e8f0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ip-consent-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  background: #0b1120;
+  border: 1px solid #2e3b5e;
+  border-radius: 10px;
+  color: #cbd5e1;
+  font-size: 12px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.ip-consent-box input,
+.ip-toggle-row input {
+  margin-top: 2px;
+  accent-color: #818cf8;
+  flex-shrink: 0;
+}
+
+.ip-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.ip-modal-actions .ip-secondary-btn {
+  flex: 0 0 auto;
+}
+
+.ip-delete-copy {
+  margin: 0 0 18px;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ip-delete-copy code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #0b1120;
+  color: #a5b4fc;
+}
+
+@media (max-width: 1100px) {
+  .ip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .ipo-subnav {
+    display: flex;
+    width: 100%;
+  }
+
+  .ipo-subnav-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+  }
+
+  .ip-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ip-header .ip-primary-btn {
+    width: 100%;
+  }
+
+  .ip-modal {
+    padding: 18px;
+  }
+
+  .ip-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .ip-modal-actions button {
+    width: 100%;
+  }
+}
+
+/* Empty and error states */
+
+.ipo-empty,
+.ipo-message,
+.ipo-error {
+  padding: 28px;
+  color: #94a3b8;
+  background: #131c2d;
+  border: 1px solid #273449;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.ipo-empty-icon {
+  display: block;
+  margin-bottom: 10px;
+  color: #818cf8;
+  font-size: 30px;
+}
+
+.ipo-empty h3 {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 16px;
+}
+
+.ipo-empty p {
+  margin: 8px 0 0;
+  font-size: 13px;
 }
 
 .ipo-error {
-  color: #b91c1c;
+  color: #fca5a5;
+  background: #29151d;
+  border-color: #7f1d1d;
 }
 
-@media (max-width: 600px) {
+/* Responsive layout */
+
+@media (max-width: 1100px) {
+  .ipo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ipo-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
   .ipo-page {
-    padding: 16px;
+    padding: 20px 14px;
   }
 
   .ipo-header h1 {
     font-size: 25px;
+  }
+
+  .ipo-summary {
+    gap: 10px;
+    margin-bottom: 26px;
+  }
+
+  .ipo-summary-card {
+    padding: 14px;
+  }
+
+  .ipo-summary-card strong {
+    font-size: 24px;
+  }
+
+  .ipo-tabs {
+    gap: 2px;
+  }
+
+  .ipo-tab {
+    padding: 11px 10px;
+    font-size: 12px;
+  }
+
+  .ipo-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ipo-toolbar select {
+    width: 100%;
+  }
+
+  .ipo-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .ipo-card {
+    padding: 18px;
+  }
+}
+
+/* IPO Applications Manager */
+
+.ip-app-card:hover {
+  border-color: #818cf8;
+  transform: translateY(-2px);
+}
+
+.ip-app-status {
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.ip-app-status-applied {
+  color: #a5b4fc;
+  background: rgba(129, 140, 248, 0.14);
+  border: 1px solid rgba(129, 140, 248, 0.35);
+}
+
+.ip-app-status-pending {
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.ip-app-status-allotted {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.ip-app-status-partially_allotted {
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.ip-app-status-not_allotted {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.ip-app-investor {
+  color: #e2e8f0;
+  font-size: 13px;
+}
+
+.ip-app-investor code {
+  margin-left: 4px;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: #131c2d;
+  color: #a5b4fc;
+  font-size: 12px;
+}
+
+.ip-muted {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.ip-app-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.ip-app-metrics span {
+  display: block;
+  color: #8493aa;
+  font-size: 11px;
+  margin-bottom: 2px;
+}
+
+.ip-app-metrics strong {
+  color: #f1f5f9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ip-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ip-field-hint {
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.ip-app-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 11px 12px;
+  background: #0b1120;
+  border: 1px solid #2e3b5e;
+  border-radius: 10px;
+  color: #e2e8f0;
+  font-size: 12px;
+}
+
+.ip-app-preview strong {
+  color: #a5b4fc;
+}
+
+.ip-app-preview small {
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+@media (max-width: 650px) {
+
+  .ip-app-metrics,
+  .ip-form-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Allotment Checker */
+
+.ip-allot-box {
+  margin-bottom: 24px;
+  padding: 20px;
+  background: #131c2d;
+  border: 1px solid #263349;
+  border-radius: 14px;
+}
+
+.ip-allot-header h3 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 17px;
+}
+
+.ip-allot-header p {
+  margin: 6px 0 16px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ip-allot-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ip-allot-profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ip-allot-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #0b1120;
+  border: 1px solid #2e3b54;
+  border-radius: 10px;
+  color: #e2e8f0;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ip-allot-chip.selected {
+  border-color: #818cf8;
+  background: rgba(129, 140, 248, 0.12);
+}
+
+.ip-allot-chip input {
+  accent-color: #818cf8;
+}
+
+.ip-allot-chip code {
+  color: #a5b4fc;
+  font-size: 12px;
+}
+
+.ip-allot-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.ip-allot-results {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #263349;
+}
+
+.ip-allot-results-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.ip-allot-results-head strong {
+  color: #f8fafc;
+  margin-right: 8px;
+}
+
+.ip-registrar-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  background: #0b1120;
+  border: 1px solid #2e3b5e;
+  border-radius: 10px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.ip-registrar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ip-registrar-link {
+  flex: 0 0 auto;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ip-allot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ip-allot-result-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  background: #0b1120;
+  border: 1px solid #263349;
+  border-radius: 12px;
+}
+
+.ip-allot-result-card code {
+  color: #a5b4fc;
+  font-size: 12px;
+}
+
+.ip-app-status-no_record_found {
+  color: #cbd5e1;
+  background: rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.ip-app-status-verification_unavailable {
+  color: #fdba74;
+  background: rgba(249, 115, 22, 0.14);
+  border: 1px solid rgba(249, 115, 22, 0.35);
+}
+
+@media (max-width: 1100px) {
+  .ip-allot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .ip-allot-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

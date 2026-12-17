@@ -8,6 +8,9 @@ import MainLayout from "./Layouts/MainLayout";
 import ProtectedRoute from "./components/ProtectedRoute";
 import Income from "./pages/Income";
 import Ipo from "./pages/Ipo";
+import IpoDetails from "./pages/IpoDetails";
+import Assistant from "./pages/Assistant";
+
 
 
 function App() {
@@ -24,6 +27,8 @@ function App() {
             <Route path="/expenses" element={<Expenses />} />
             <Route path="/income" element={<Income />} />
             <Route path="/ipo" element={<Ipo />} />
+            <Route path="/ipo/:symbol" element={<IpoDetails />} />
+            <Route path="/assistant" element={<Assistant />} />
           </Route>
         </Route>
       </Routes>

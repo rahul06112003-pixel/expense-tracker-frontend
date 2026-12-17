@@ -6,13 +6,24 @@ async function apiRequest(endpoint, options = {}) {
     credentials: "include",
   });
 
-  const data = await response.json();
+  const text = await response.text();
+  let data = {};
+  if (text) {
+    try {
+      data = JSON.parse(text);
+    } catch {
+      data = { message: text };
+    }
+  }
 
- if (!response.ok) {
-  const error = new Error(data.message || "Something went wrong");
-  error.status = response.status;
-  throw error;
- }
+  if (!response.ok) {
+    const error = new Error(data.message || "Something went wrong");
+    error.status = response.status;
+    if (data.errors || data.error) {
+      error.errors = data.errors || data.error;
+    }
+    throw error;
+  }
 
   return data;
 }
